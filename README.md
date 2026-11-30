@@ -1,4 +1,4 @@
-# 🧬 ACMG in 13 Questions
+#  ACMG in 13 Questions
 
 > **40,000 variants, now what?**
 > A plain-English guide to the 13 evidence attributes behind ACMG/AMP variant classification: what you are *actually* supposed to look at in your exome variants, and what nobody explains clearly.
@@ -31,7 +31,7 @@ This guide explains each one in simple language.
         │
         ▼
    ┌─────────────┐     ┌──────────────────────────────────┐
-   │ 🧪 VCF/VEP  │────▶│  1. Is it RARE?        (PM2/BA1) │
+   │  VCF/VEP  │────▶│  1. Is it RARE?        (PM2/BA1) │
    └─────────────┘     │  2. Does it BREAK it?  (PVS1)    │
                        │  3. Predicted harmful? (PP3/BP4) │
                        │  4. Known before?      (PS1/PM5) │
@@ -60,7 +60,7 @@ This guide explains each one in simple language.
 
 ## 📋 Quick reference table
 
-| # | Attribute | 🔴 Pathogenic | 🟢 Benign |
+| # | Attribute |  Pathogenic |  Benign |
 |---|-----------|:-------------:|:---------:|
 | 1 | Computational data | PP3 | BP4 |
 | 2 | Population data | PM2 | BA1 |
